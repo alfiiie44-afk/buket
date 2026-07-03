@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-floral text-ink antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(248, 215, 221, 0.75);
+  color: #3f3a3a;
+}
+
+@layer components {
+  .glass-card {
+    @apply border border-white/80 bg-white/60 backdrop-blur-xl shadow-soft;
+  }
+
+  .section-shell {
+    @apply mx-auto max-w-7xl px-4 md:px-6;
+  }
+
+  .section-title {
+    @apply text-3xl font-bold md:text-4xl;
+  }
+
+  .pill-btn {
+    @apply inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold transition duration-300 ease-out;
+  }
+
+  .pill-btn-primary {
+    @apply pill-btn bg-ink text-white shadow-soft hover:-translate-y-0.5 hover:bg-[#595151];
+  }
+
+  .pill-btn-secondary {
+    @apply pill-btn border border-line bg-white/70 text-ink hover:-translate-y-0.5 hover:shadow-soft;
+  }
+
+  .soft-input {
+    @apply w-full rounded-2xl border border-line bg-white px-4 py-3 text-sm outline-none placeholder:text-muted/60 focus:border-blush focus:ring-2 focus:ring-blush/30;
+  }
+
+  .card-hover {
+    @apply transition duration-300 ease-out hover:-translate-y-1 hover:shadow-glow;
+  }
+}
